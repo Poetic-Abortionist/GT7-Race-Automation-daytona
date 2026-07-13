@@ -57,20 +57,12 @@ py main.py -left 120
 ```
 
 ### Controller settings
-It is necessary to map acceleration as well as left and right steering to the d-pad.
-
-**Nitrous → R1 (required):**
-1. In GT7, open **Options** → **Controller Settings** (or the button configuration / input mapping menu).
-2. Find the **Nitrous** (NOS / boost) binding.
-3. Remap nitrous to **R1**.
-4. Confirm / save the mapping.
-
-The script holds the keyboard key `3` for the entire race (alongside acceleration on `enter`). With nitrous bound to **R1** in-game, ensure PS Remote Play maps keyboard `3` to **R1** so the hold registers as continuous nitrous use.
+It is necessary to map acceleration as well as left and right steering to the d-pad. Remap nitrous to **R1** in the game (the script holds keyboard `3` with acceleration for the full race).
 
 ### In-game settings
 - enable traction control
 - decrease opponents strength in the top-left menu 'options' (will not affect prize money)
-- remap **nitrous to R1** (see Controller settings above)
+- remap **nitrous to R1**
 
 ## Notes
 
