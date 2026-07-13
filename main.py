@@ -5,7 +5,7 @@ import pyautogui
 
 # Default parameters - these can be overridden with command
 # line arguments. See end of script for details.
-RACE_DURATION = 1500
+RACE_DURATION = 1666
 DIRECTION = "right"
 SILENCE = False
 
@@ -27,6 +27,12 @@ def hold(key: str, duration: float) -> None:
         time.sleep(duration)
 
 
+def use_nitrous():
+    """Hold the nitrous button (3) for the duration of the race."""
+
+    return pyautogui.hold("3")
+
+
 def ride_rail(direction: str) -> None:
     """
     This will drive a car around any convex hull while hugging
@@ -35,7 +41,7 @@ def ride_rail(direction: str) -> None:
     """
 
     race_start = time.time()
-    with pyautogui.hold("enter"):
+    with pyautogui.hold("enter"), use_nitrous():
         while time.time() - race_start < RACE_DURATION:
             hold(direction, 0.2)
             time.sleep(0.1)
