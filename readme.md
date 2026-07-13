@@ -6,7 +6,7 @@ This version is specialized for money grind using Daytona custom race in version
 
 I only tested with engine-swapped abarth 595 SS '70. Time / steer may vary if you use different cars.
 
-To make it work, you need to install older version of PS Remote Play, as the latest version does not take PyAutoGUI (see https://forum.psnprofiles.com/topic/142048-is-jump-script-method-even-possible-these-days/?do=findComment&comment=2752418). Further, WSL may not work - I had to use windows' version of python with PyAutoGUI installed, and run powershell as Administrator.
+This setup uses **[chiaki-ng](https://streetpea.github.io/chiaki-ng/)** instead of the official PS Remote Play app (the latest official Remote Play often does not accept PyAutoGUI — see https://forum.psnprofiles.com/topic/142048-is-jump-script-method-even-possible-these-days/?do=findComment&comment=2752418). Further, WSL may not work - I had to use windows' version of python with PyAutoGUI installed, and run powershell as Administrator.
 
 Script should be run with your cursor on "start" in the screen for the custom race, along with "Settings", "Exit", etc. on the right. After this the grinding will be automated.
 
@@ -23,13 +23,13 @@ which might affect if the car gets spinning.
 
 ====================================
 
-The `main.py` script allows you to automate racing circular tracks using PyAutoGUI and PS Remote Play. Depending on the car and track you race, you can make 400K/hr or more. NOTE: The track must have unidirectional turns, meaning every turn should be either left or right. I think the script should work on any platform.
+The `main.py` script allows you to automate racing circular tracks using PyAutoGUI and **chiaki-ng** (not official PS Remote Play). Depending on the car and track you race, you can make 400K/hr or more. NOTE: The track must have unidirectional turns, meaning every turn should be either left or right. I think the script should work on any platform.
 
 While racing, the script holds **acceleration** and **nitrous** together for the full race duration (keyboard `enter` + `3`), and periodically steers toward the chosen rail.
 
 ## Instructions
 
-All you need to do is open PS Remote Play and then navigate to the race start screen for the track you want to automate. This is the screen with `Start`, `Settings`, and `Exit` buttons. Make sure that the remote play window is in the middle of your primary monitor because the script clicks the center of the screen to get the winow's focus.
+All you need to do is open **chiaki-ng**, connect to your PS5, and then navigate to the race start screen for the track you want to automate. This is the screen with `Start`, `Settings`, and `Exit` buttons. Make sure that the chiaki-ng window is in the middle of your primary monitor because the script clicks the center of the screen to get the window's focus.
 
 Next, open a terminal with administrator privileges (I had to use administrator privileges, but you might not have to). Navigate to the directory containing this script and run it:
 
